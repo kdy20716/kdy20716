@@ -33,7 +33,7 @@
 - **Engine** Unity 6 (URP) · C# 45+ 모듈 · 64비트 비트마스크 판정
 - **Live-Ops** Google Play 로그인 · 실서버 월간 랭킹 TOP 100 · 시즌 1 패스 · AdMob 이어하기
 - **Global** 4개국어(한·영·일·중) 지원
-- 🔗 [Google Play](https://play.google.com/store/apps/details?id=com.MallangGames.MallangBlast) · [WebGL 플레이](https://kdy20716.github.io/mallang-blast/) · [발표자료 PDF](asset/mallang/Mallang_Blast_Presentation.pdf)
+- 🔗 [Google Play](https://play.google.com/store/apps/details?id=com.MallangGames.MallangBlast) · [WebGL 플레이](https://kdy20716.github.io/mallang-blast/) · [발표자료 PDF](https://kdy20716.github.io/asset/mallang/Mallang_Blast_Presentation.pdf)
 
 ### 🌟 루미 스텔라: 별빛의 씨앗 (Lumi Stella) — 검은망고 출시
 <img src="asset/lumi-stella/00_preview.jpg" alt="Lumi Stella: Seeds of Starlight" width="640">
@@ -43,7 +43,7 @@
 - **Tech** TypeScript 43K+줄(110파일) · Vite · Phaser 3 + Three.js · Node.js/Socket.io 권한 서버 · Firebase
 - **Design** 18개 마을 · 맵 178개 · 체육관 8곳 기믹 퍼즐 · 루미 122종 · 생활 도감 90종
 - **Content** 캐릭터 일러스트 247명 · 오리지널 BGM 28곡 · 공식 트레일러 V3 · 스토리 모드 & 실시간 멀티플레이
-- 🔗 [검은망고에서 보기](https://www.mangomarket.ai.kr/service/lumi-stella) · [무료로 플레이](https://lumistella.vercel.app/) · [포트폴리오 PDF](asset/lumi-stella/Lumi-Stella-Portfolio.pdf)
+- 🔗 [검은망고에서 보기](https://www.mangomarket.ai.kr/service/lumi-stella) · [무료로 플레이](https://lumistella.vercel.app/) · [포트폴리오 PDF](https://kdy20716.github.io/asset/lumi-stella/Lumi-Stella-Portfolio.pdf)
 
 ### 🏃 Sky Dash — Roblox Live
 <img src="asset/skydash/hero.jpg" alt="Sky Dash" width="640">
@@ -52,7 +52,7 @@
 
 - **Tech** Luau 12,800+줄 · 서버 권한 판정 · DataStore 세션 잠금 · 씬 스트리밍(부품 5.5만 개 최적화) · 14개 언어
 - **Design** 동적 장애물 간격 규칙 · 밸런스 시뮬레이터 · 펫 36종 / 환생 / 상품 56개
-- 🔗 [Roblox에서 플레이](https://www.roblox.com/games/112202436911534) · [포트폴리오 PDF](asset/skydash/SkyDash_Portfolio.pdf)
+- 🔗 [Roblox에서 플레이](https://www.roblox.com/games/112202436911534) · [포트폴리오 PDF](https://kdy20716.github.io/asset/skydash/SkyDash_Portfolio.pdf)
 
 ### ⭕ OX Quiz Survival — Roblox Live v23
 <img src="asset/ox-game/overview.jpg" alt="OX Quiz Survival" width="640">
@@ -61,7 +61,7 @@
 
 - **Tech** Luau 11K+줄 · 30개 모듈 · 서버 권한 판정·안티치트 · DataStore 락 & 영수증 검증
 - **Design** 1,156문항 · 패자부활 · 칭호 25종 · 6개국어 개인 전광판
-- 🔗 [Roblox에서 플레이](https://www.roblox.com/games/136856742713632) · [포트폴리오 PDF](asset/ox-game/OX_Quiz_Survival_Portfolio.pdf)
+- 🔗 [Roblox에서 플레이](https://www.roblox.com/games/136856742713632) · [포트폴리오 PDF](https://kdy20716.github.io/asset/ox-game/OX_Quiz_Survival_Portfolio.pdf)
 
 ### 🗳️ 픽픽 (PickPick) — 1 vs 1 이미지 투표 커뮤니티
 <img src="asset/pickpick/pickpick_banner.png" alt="PickPick" width="640">
@@ -69,7 +69,7 @@
 결정을 내리기 힘들 때 사람들의 선택을 빠르게 확인할 수 있는 웹 서비스입니다. 기획·설계·개발을 맡았습니다.
 
 - 1 vs 1 이미지 투표 · 누구나 주제 생성 · 실시간 인기 랭킹
-- 🔗 [서비스 바로가기](https://pickpick.dev/) · [기획서 PDF](asset/pickpick/픽픽.pdf)
+- 🔗 [서비스 바로가기](https://pickpick.dev/) · [기획서 PDF](https://kdy20716.github.io/asset/pickpick/%ED%94%BD%ED%94%BD.pdf)
 
 ### ☁️ 천공의 계승자 (Skybound: Heirs of the Sky) — 베일에 싸인 개발작
 <img src="asset/heir-to-the-sky/veil_sunset.svg" alt="노을을 바라보는 천공의 계승자 실루엣" width="640">
